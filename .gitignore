@@ -1,0 +1,11 @@
+
+**/.env
+
+**/.env.*
+
+.envrc
+docker.env
+rapido.txt
+/testing
+token.txt
+/resources
